@@ -34,7 +34,12 @@ export interface Course {
   icon: string;
   featured?: boolean;
   isNew?: boolean;
+  rating?: number;
+  students?: number;
+  certification?: string;
+  mode?: 'online' | 'offline' | 'hybrid';
 }
+
 
 // ── EXISTING COURSES (unchanged) ─────────────────────────────────────────────
 
@@ -54,6 +59,9 @@ export const existingCourses: Course[] = [
     careers: ['Data Entry Operator', 'Office Assistant'],
     icon: '💻',
     featured: true,
+    rating: 4.5,
+    students: 1200,
+    mode: 'offline'
   },
   {
     id: 'dca-diploma-computer-applications',
@@ -70,6 +78,9 @@ export const existingCourses: Course[] = [
     careers: ['Computer Operator', 'Data Entry'],
     icon: '🎓',
     featured: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'advanced-excel-mis-course',
@@ -86,6 +97,9 @@ export const existingCourses: Course[] = [
     careers: ['MIS Executive', 'Data Analyst'],
     icon: '📊',
     featured: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'full-stack-web-development',
@@ -102,6 +116,9 @@ export const existingCourses: Course[] = [
     careers: ['Frontend Developer', 'Backend Developer'],
     icon: '🌐',
     featured: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'web-design-course',
@@ -116,6 +133,9 @@ export const existingCourses: Course[] = [
     eligibility: '10th Pass, Basic Computer',
     careers: ['Web Designer', 'UI Designer'],
     icon: '🎨',
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'python-programming-certification',
@@ -132,6 +152,9 @@ export const existingCourses: Course[] = [
     careers: ['Python Developer', 'Backend Developer'],
     icon: '🐍',
     featured: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'c-cpp-programming-course',
@@ -146,6 +169,9 @@ export const existingCourses: Course[] = [
     eligibility: '12th Pass (PCM preferred)',
     careers: ['Software Developer', 'Embedded Systems'],
     icon: '⚙️',
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'data-analysis-course',
@@ -162,6 +188,9 @@ export const existingCourses: Course[] = [
     careers: ['Data Analyst', 'Business Analyst'],
     icon: '📈',
     featured: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'tally-prime-gst-accounting',
@@ -178,6 +207,9 @@ export const existingCourses: Course[] = [
     careers: ['Accountant', 'GST Practitioner'],
     icon: '🧾',
     featured: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'graphic-designing-course',
@@ -193,6 +225,9 @@ export const existingCourses: Course[] = [
     eligibility: '10th Pass, Creative Aptitude',
     careers: ['Graphic Designer', 'Logo Designer'],
     icon: '🖌️',
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'skill-development-job-training',
@@ -208,6 +243,9 @@ export const existingCourses: Course[] = [
     eligibility: 'Graduate or Final Year Student',
     careers: ['Any IT / Corporate Role', 'BPO'],
     icon: '🚀',
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
 ];
 
@@ -232,6 +270,9 @@ export const newCourses: Course[] = [
     icon: '🤖',
     featured: true,
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'python-data-science',
@@ -250,6 +291,9 @@ export const newCourses: Course[] = [
     icon: '🐍',
     featured: true,
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'power-bi',
@@ -267,6 +311,9 @@ export const newCourses: Course[] = [
     careers: ['Power BI Developer', 'BI Analyst', 'Data Analyst'],
     icon: '📊',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'tableau',
@@ -283,6 +330,9 @@ export const newCourses: Course[] = [
     careers: ['Tableau Developer', 'Data Analyst', 'BI Analyst'],
     icon: '📉',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'prompt-engineering',
@@ -300,6 +350,9 @@ export const newCourses: Course[] = [
     careers: ['AI Prompt Engineer', 'AI Content Specialist', 'AI Consultant'],
     icon: '🧠',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'business-analytics',
@@ -316,6 +369,9 @@ export const newCourses: Course[] = [
     careers: ['Business Analyst', 'Data Analyst', 'MIS Executive'],
     icon: '📐',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'sql-data-analytics',
@@ -332,6 +388,9 @@ export const newCourses: Course[] = [
     careers: ['SQL Developer', 'Data Analyst', 'Database Admin'],
     icon: '🗄️',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'data-analytics',
@@ -349,6 +408,9 @@ export const newCourses: Course[] = [
     careers: ['Data Analyst', 'Business Analyst', 'MIS Analyst'],
     icon: '🔬',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'sap-fico',
@@ -367,6 +429,9 @@ export const newCourses: Course[] = [
     icon: '⚙️',
     featured: true,
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'technical-analysis',
@@ -383,6 +448,9 @@ export const newCourses: Course[] = [
     careers: ['Technical Analyst', 'Stock Trader', 'Investment Advisor'],
     icon: '📈',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'full-stack-development',
@@ -400,6 +468,9 @@ export const newCourses: Course[] = [
     careers: ['Full Stack Developer', 'React Developer', 'Node.js Developer'],
     icon: '🌐',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
 
   // ── Finance & Accounting ─────────────────────────────────────────────────
@@ -420,6 +491,9 @@ export const newCourses: Course[] = [
     icon: '🧾',
     featured: true,
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'financial-modeling',
@@ -436,6 +510,9 @@ export const newCourses: Course[] = [
     careers: ['Financial Analyst', 'Investment Analyst', 'FP&A Analyst'],
     icon: '📐',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'investment-banking',
@@ -453,6 +530,9 @@ export const newCourses: Course[] = [
     careers: ['Investment Banker', 'Equity Research Analyst', 'M&A Analyst'],
     icon: '🏦',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'banking-finance',
@@ -469,6 +549,9 @@ export const newCourses: Course[] = [
     careers: ['Banking Executive', 'Credit Analyst', 'Financial Advisor'],
     icon: '💳',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'cost-accounting',
@@ -485,6 +568,9 @@ export const newCourses: Course[] = [
     careers: ['Cost Accountant', 'Budget Analyst', 'MIS Executive'],
     icon: '🧮',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'international-accounting',
@@ -501,6 +587,9 @@ export const newCourses: Course[] = [
     careers: ['International Accountant', 'IFRS Specialist', 'Tax Consultant'],
     icon: '🌍',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'payroll-management',
@@ -517,6 +606,9 @@ export const newCourses: Course[] = [
     careers: ['Payroll Executive', 'HR Executive', 'Payroll Manager'],
     icon: '👥',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'tally-prime-gst',
@@ -534,6 +626,9 @@ export const newCourses: Course[] = [
     careers: ['Tally Operator', 'Accountant', 'GST Executive'],
     icon: '🖥️',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'stock-market-trading',
@@ -551,6 +646,9 @@ export const newCourses: Course[] = [
     careers: ['Stock Trader', 'Technical Analyst', 'Investment Advisor'],
     icon: '📈',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
 
   // ── Digital Marketing ────────────────────────────────────────────────────
@@ -571,6 +669,9 @@ export const newCourses: Course[] = [
     icon: '🎯',
     featured: true,
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'seo-course',
@@ -587,6 +688,9 @@ export const newCourses: Course[] = [
     careers: ['SEO Executive', 'SEO Specialist', 'Content SEO Writer'],
     icon: '🔍',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'social-media-marketing',
@@ -603,6 +707,9 @@ export const newCourses: Course[] = [
     careers: ['Social Media Manager', 'Content Creator', 'Brand Manager'],
     icon: '📲',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'google-ads',
@@ -620,6 +727,9 @@ export const newCourses: Course[] = [
     careers: ['Google Ads Specialist', 'PPC Executive', 'SEM Analyst'],
     icon: '🔵',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'content-marketing',
@@ -636,6 +746,9 @@ export const newCourses: Course[] = [
     careers: ['Content Marketing Executive', 'Content Writer', 'Copywriter'],
     icon: '✍️',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'performance-marketing',
@@ -653,6 +766,9 @@ export const newCourses: Course[] = [
     careers: ['Performance Marketing Executive', 'Growth Marketing Analyst', 'Paid Media Specialist'],
     icon: '🚀',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
   {
     id: 'meta-ads',
@@ -669,6 +785,9 @@ export const newCourses: Course[] = [
     careers: ['Meta Ads Specialist', 'Facebook Ads Manager', 'Paid Social Specialist'],
     icon: '📘',
     isNew: true,
+    rating: 4.5,
+  students: 1200,
+  mode: 'offline'
   },
 ];
 
